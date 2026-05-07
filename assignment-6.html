@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Grid Layout</title>
+<style>
+    body {
+        background: whitesmoke;
+	} h1 {
+		text-align: center;
+    } #container {
+        width: 800px;
+        height: 800px;
+        background: white;
+        border: 1px solid dimgray;
+        margin: 24px auto;
+		display: grid;
+		grid-template: 400px 400px / 400px 400px;
+	} #container div {
+		font: 72pt/1.4em Candara;
+	} #container div:nth-child(1) {
+		background: url("1-2balloonsH.jpg");
+		background-repeat: no-repeat;
+		background-size: cover;
+		background-position: center;
+	} #container div:nth-child(2) {
+		background: url("4_1balloonV.jpg");
+		background-repeat: no-repeat;
+		background-size: 110%;
+		grid-area: 1/2/3/3;
+	}	#container div:nth-child(3) {
+		background: url("3-multiballoonH.jpg");
+		background-repeat: no-repeat;
+		background-size: 150%; 
+	}
+</style>
+</head>
+
+<body>
+	<h1>Assignment 6 &bull; Grid Layout</h1>
+    <div id="container">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</body>
+</html>
